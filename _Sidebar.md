@@ -8,7 +8,7 @@ CyComponent
 -----------
 ####[Introduction]
 ####Tutorial
-####Interface
+####[API](https://github.com/cyComponent/cyFramework/wiki/CyComponent-API)
 
 CyStore
 -----------

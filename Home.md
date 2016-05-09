@@ -1,6 +1,6 @@
 Welcome to the CyFramework wiki!
 
-What is the CyFramework?
+####What is all this stuff?
   **CyFramework**, **CyComponents**, and **CyStores** provide the front end component to the Cytoscape Cyberinfrastructure. We're obsessed with providing high quality tools for building rich applications that create value for the scientific community. 
 
 With **CyComponents** you can create modular, reusable sections of user interface that can communicate with a host of other scientific tools and data structures provided by our community of developers and research scientists.

@@ -30,4 +30,4 @@ CyStore
 -----------
 ####[Introduction](https://github.com/cyComponent/cyFramework/wiki/CyStore-Introduction)
 ####Tutorial
-####Interface
+####[https://github.com/cyComponent/cyFramework/wiki/CyStore-API](https://github.com/cyComponent/cyFramework/wiki/CyStore-API)

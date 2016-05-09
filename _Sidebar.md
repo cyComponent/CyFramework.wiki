@@ -1,11 +1,11 @@
 CyFramework
 -----------
-Introduction
-Tutorial
-API
+*Introduction
+*Tutorial
+*API
 
 CyComponent
 -----------
-Introduction
-Tutorial
-Interface
+*Introduction
+*Tutorial
+*Interface

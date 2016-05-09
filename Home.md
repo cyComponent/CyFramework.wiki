@@ -7,7 +7,7 @@ With **CyComponents** you can create modular, reusable sections of user interfac
 
 With **CyStores** you can scale your front end app to work with large quantities of scientific data, share configuration between fleets of CyComponents, and easy move state between servers and clients. 
 
-The CyFramework allows you to deploy CyStores and CyComponents into any web page, whether you're using Angular, React, or any other popular front end library or framework (or none at all), the CyFramework makes integration easy. 
+The *CyFramework* allows you to deploy CyStores and CyComponents into any web page, whether you're using Angular, React, or any other popular front end library or framework (or none at all), the CyFramework makes integration easy. 
 
 We have a table of contents below (you can also find it always available to your right as you read its page).
 

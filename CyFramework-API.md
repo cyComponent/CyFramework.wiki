@@ -1,6 +1,3 @@
-CyFramework API
----------------
-
 ###Framework Config
 This static class method produces a new CyFramework instance. It optionally takes two parameters. The first provides a list of CyComponents that would like to create state inside the framework. See the individual docementation for a component, it may require inclusion in this field. The second field provides an object that allows configuration of the default CyFramework State.
 

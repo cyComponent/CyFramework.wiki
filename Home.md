@@ -1,5 +1,5 @@
 Welcome to the CyFramework wiki!
---------------------------------
+================================
 
 ####What is all this stuff?
   **CyFramework**, **CyComponents**, and **CyStores** provide the front end component to the Cytoscape Cyberinfrastructure. We're obsessed with providing high quality tools for building rich applications that create value for the scientific community. 
@@ -11,6 +11,9 @@ With **CyStores** you can scale your front end app to work with large quantities
 The **CyFramework** allows you to deploy CyStores and CyComponents into any web page, whether you're using Angular, React, or any other popular front end library or framework (or none at all), the CyFramework makes integration easy. 
 
 We have a table of contents below (you can also find it always available to your right as you read its page).
+
+Table of Contents
+=================
 
 CyFramework
 -----------

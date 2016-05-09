@@ -1,8 +1,11 @@
 There's often a need to store and share related chunks of data in a front end web application. For example, many CyComponents need to share a collection of objects that represent networks. Some CyComponents modify this collection by allowing users to edit networks, and others simply display network data in a graphical or tabular format. It would become very expensive to hold a copy of the network data in each Component, and handle the complexity of exchanging data between CyComponents and CyComponent users. 
 
-**CyStores allows you to store your data in once place that all interested parties can access, and provide a well defined API for mutating your data.** CyStores come in two flavors:
+**CyStores allows you to store your data in once place that all interested parties can access, and provide a well defined API for mutating your data.**
+
+CyStores come in two flavors:
  * Internal CyStore - A CyStore which a CyComponent creates for itself to handle state that only makes sense for that Component, like internal bookeeping of button clicks, toggles, etc. 
  * External CyStore - A CyStore that stands by itself, with many consumers. 
+
 When you initialize your CyFramework, you can optionally pass external CyStores to the framework for it to handle. You can also pass CyComponents, which can then register their own internal CyStores. 
 
 

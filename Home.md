@@ -25,9 +25,10 @@ CyComponent
 ####[Introduction]
 ####Tutorial
 ####Interface
+####[API](https://github.com/cyComponent/cyFramework/wiki/CyComponent-API)
 
 CyStore
 -----------
 ####[Introduction](https://github.com/cyComponent/cyFramework/wiki/CyStore-Introduction)
 ####Tutorial
-####[https://github.com/cyComponent/cyFramework/wiki/CyStore-API](https://github.com/cyComponent/cyFramework/wiki/CyStore-API)
+####[API](https://github.com/cyComponent/cyFramework/wiki/CyStore-API)

@@ -9,4 +9,4 @@ Exports
 Value: A valid React component
 
 ####Stores
-Value: An object with store names as keys and store objects as values. See the store api for details.
+Value: An object with store names as keys and store objects as values. See the [store api](https://github.com/cyComponent/cyFramework/wiki/CyStore-API) for details.

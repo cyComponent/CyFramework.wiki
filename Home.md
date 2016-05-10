@@ -16,15 +16,14 @@ Here's a table of contents below (you can also find it always available to your 
 
 CyFramework
 -----------
-####[Introduction]
-####[Tutorial]
+####[Introduction](https://github.com/cyComponent/CyFramework/wiki/CyFramework-Introduction)
+####[Tutorial](https://github.com/cyComponent/CyFramework/wiki/CyFramework-Tutorial)
 ####[API](https://github.com/cyComponent/cyFramework/wiki/CyFramework-API)
 
 CyComponent
 -----------
-####[Introduction]
+####[Introduction](https://github.com/cyComponent/CyFramework/wiki/CyComponent-Introduction)
 ####Tutorial
-####Interface
 ####[API](https://github.com/cyComponent/cyFramework/wiki/CyComponent-API)
 
 CyStore

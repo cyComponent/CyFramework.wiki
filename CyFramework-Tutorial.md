@@ -57,7 +57,7 @@ Here's the full index.html:
   <body>
     <div id="sample"></div>
     <script>
-var cyto = CyFramework.config()
+      var cyto = CyFramework.config()
       cyto.render(CyComponentScaffold, document.getElementById('sample'))
     </script>
   </body>

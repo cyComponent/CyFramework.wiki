@@ -12,8 +12,3 @@ A CyStore which a CyComponent creates for itself to handle state that only makes
 A CyStore that stands by itself, with many consumers. These stores usually store important application data like the working set of networks, centralized user information, etc. You create external CyStores as discrete projects using the CyStoreScaffold. To initialize these stores, you must pass these valid store objects to the CyFramework upon initialization, just as you would with a CyComponent.
 
 ---
-
-A CyStore allows user created web applications, CyComponents, and other services to store and share state. A CyStore defines:
- * An initial state, from a rudimentary value to a complex object tree, that gets stored in the CyFramework when its initialized
- * A series of functions called action creators, that create actions the store can use to transition from one state to the next.
-

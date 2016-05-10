@@ -12,7 +12,7 @@ First, create a new index.html file with usual boilerplate:
 
 Next, add a div with an id of 'sample-component' in the body of the page. We're going to attach our Component to this div using its id:
 
-```
+```html
 <body>
   <<div id="sample"></div>
 </body>
@@ -20,7 +20,7 @@ Next, add a div with an id of 'sample-component' in the body of the page. We're 
 
 Now we need to include our libraries. We need the framework library, and its dependancy, react. For the purpose of this demo, we will add React from a CDN. We'll also include a sample component, namely the CyComponent project, CyComponentScaffold:
 
-```
+```html
  <head>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-with-addons.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-dom.min.js"></script>
@@ -31,7 +31,7 @@ Now we need to include our libraries. We need the framework library, and its dep
 
 We're now ready to write some javascript. It's a simple two lines that will make your body look like this:
 
-```
+```html
   <body>
     <div id="sample"></div>
     <script>

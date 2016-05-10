@@ -42,3 +42,24 @@ We're now ready to write some javascript. It's a simple two lines that will make
 ```
 
 That's it. The first line creates a new instance of the framework. The second line calls a method on our newly minted instance called `render` with two arguments, the CyComponentScaffold, and a reference to the div. The framework will take the component, and render it into the div for us. 
+
+Here's the full index.html:
+
+```html
+<!doctype html>
+<html>
+  <head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-with-addons.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-dom.min.js"></script>
+  <script src="CyFramework/build/CyFramework.js"></script>
+  <script src="CyComponentScaffold/build/CyComponent.js"></script>
+  </head>
+  <body>
+    <div id="sample"></div>
+    <script>
+var cyto = CyFramework.config()
+      cyto.render(CyComponentScaffold, document.getElementById('sample'))
+    </script>
+  </body>
+</html>
+```

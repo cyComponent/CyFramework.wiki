@@ -35,9 +35,10 @@ We're now ready to write some javascript. It's a simple two lines that will make
   <body>
     <div id="sample"></div>
     <script>
-      var cyto = CyFramework.config([], {})) //Line 1
+      var cyto = CyFramework.config() //Line 1
       cyto.render(CyComponentScaffold, document.getElementById('sample')) //Line 2
     </script>
   </body>
 ```
 
+That's it. The first line creates a new instance of the framework. The second line calls a method on our newly minted instanced called render with two arguments, the component that we included, and a reference to the div. The framework will take the component, and render it into the div for us. 

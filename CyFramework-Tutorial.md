@@ -41,4 +41,4 @@ We're now ready to write some javascript. It's a simple two lines that will make
   </body>
 ```
 
-That's it. The first line creates a new instance of the framework. The second line calls a method on our newly minted instanced called render with two arguments, the component that we included, and a reference to the div. The framework will take the component, and render it into the div for us. 
+That's it. The first line creates a new instance of the framework. The second line calls a method on our newly minted instance called `render` with two arguments, the CyComponentScaffold, and a reference to the div. The framework will take the component, and render it into the div for us. 

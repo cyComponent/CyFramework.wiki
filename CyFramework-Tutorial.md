@@ -1,0 +1,43 @@
+First, create a new index.html file with usual boilerplate:
+
+```
+<!doctype html>
+<html>
+  <head>
+  </head>
+  <body>
+  </body>
+</html>
+```
+
+Next, add a div with an id of 'sample-component' in the body of the page. We're going to attach our Component to this div using its id:
+
+```
+<body>
+  <<div id="sample"></div>
+</body>
+```
+
+Now we need to include our libraries. We need the framework library, and its dependancy, react. For the purpose of this demo, we will add React from a CDN. We'll also include a sample component, namely the CyComponent project, CyComponentScaffold:
+
+```
+ <head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-with-addons.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.2/react-dom.min.js"></script>
+  <script src="CyFramework/build/CyFramework.js"></script>
+  <script src="CyComponentScaffold/build/CyComponent.js"></script>
+  </head>
+```
+
+We're now ready to write some javascript. It's a simple two lines that will make your body look like this:
+
+```
+  <body>
+    <div id="sample"></div>
+    <script>
+      var cyto = CyFramework.config([], {})) //Line 1
+      cyto.render(CyComponentScaffold, document.getElementById('sample')) //Line 2
+    </script>
+  </body>
+```
+

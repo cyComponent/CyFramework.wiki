@@ -1,7 +1,7 @@
 CyFramework
 -----------
 ####[Introduction](https://github.com/cyComponent/CyFramework/wiki/CyFramework-Introduction)
-####[Tutorial]
+####[Tutorial](https://github.com/cyComponent/CyFramework/wiki/CyFramework-Tutorial)
 ####[API](https://github.com/cyComponent/cyFramework/wiki/CyFramework-API)
 
 CyComponent

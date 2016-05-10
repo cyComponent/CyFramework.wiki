@@ -1,6 +1,6 @@
 First, create a new index.html file with usual boilerplate:
 
-```
+```html
 <!doctype html>
 <html>
   <head>

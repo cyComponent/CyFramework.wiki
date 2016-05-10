@@ -6,7 +6,7 @@ CyFramework
 
 CyComponent
 -----------
-####[Introduction]
+####[Introduction](https://github.com/cyComponent/CyFramework/wiki/CyComponent-Introduction)
 ####Tutorial
 ####[API](https://github.com/cyComponent/cyFramework/wiki/CyComponent-API)
 
